@@ -1,0 +1,28 @@
+name: scan cf ips
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download CloudflareSpeedTest
+        run: |
+          wget -q https://github.com/XIU2/CloudflareSpeedTest/releases/latest/download/cfst_linux_amd64.tar.gz
+          tar -zxf cfst_linux_amd64.tar.gz
+          chmod +x cfst
+      - name: Scan
+        run: ./cfst -f ip.txt -o result.csv -dd -dn 400 -tl 300 -tlr 0 -n 200 -p 0
+      - name: Convert to txt lists
+        run: python3 scripts/convert.py result.csv
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add best-cf-ip-scanned-top*.txt
+          git diff --cached --quiet || git commit -m "chore: update cf ips"
+          git push
