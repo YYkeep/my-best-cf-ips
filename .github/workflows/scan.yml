@@ -1,30 +1,50 @@
 name: scan cf ips
+
 on:
   schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch: {}
+    - cron: "0 */6 * * *"   # 每 6 小时跑一次, 和原仓库一样
+  workflow_dispatch: {}     # 也能手动点 Run workflow 立即跑一次
+
 permissions:
   contents: write
+
 jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Download CloudflareSpeedTest
         run: |
           wget -q https://github.com/XIU2/CloudflareSpeedTest/releases/latest/download/cfst_linux_amd64.tar.gz
           tar -zxf cfst_linux_amd64.tar.gz
+          # v2.3.5 起解压后在子目录 cfst_linux_amd64/ 里, 不是当前目录
           if [ -f cfst_linux_amd64/cfst ]; then mv cfst_linux_amd64/cfst ./cfst; fi
           chmod +x cfst
           ls -lh cfst
+
       - name: Scan
-        run: ./cfst -f ip.txt -o result.csv -dd -dn 400 -tl 300 -tlr 0 -n 200 -p 0
+        # -dd: 不做下载测速, 只按延迟排 (原仓库就是按延迟排序)
+        # -dn 400: 取前 400 个, 供 top20/50/100/200/400 切分
+        # -tl 300 -tlr 0: 只要延迟 <300ms、零丢包的
+        # -p 0: 不打印结果到日志, 只写 result.csv
+        # 先用 -httping 测: 能从响应头拿到真实 colo (HKG/TPE/LAX...),
+        # 按 colo 分文件 (美国/香港/台湾各一份); 拿不到就回落到 TCP 测
+        run: |
+          ./cfst -httping -f ip.txt -o result.csv -dd -dn 400 -tl 300 -tlr 0 -n 200 -p 0 || true
+          if [ ! -s result.csv ] || [ "$(wc -l < result.csv)" -lt 10 ]; then
+            echo "httping got nothing, fallback to tcping"
+            ./cfst -f ip.txt -o result.csv -dd -dn 400 -tl 300 -tlr 0 -n 200 -p 0
+          fi
+          head -5 result.csv
+
       - name: Convert to txt lists
         run: python3 scripts/convert.py result.csv
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add best-cf-ip-scanned-top*.txt
-          git diff --cached --quiet || git commit -m "chore: update cf ips"
+          git add best-cf-ip-*.txt
+          git diff --cached --quiet || git commit -m "chore: update cf ips $(date -u +%Y-%m-%d\ %H:%M)"
           git push
