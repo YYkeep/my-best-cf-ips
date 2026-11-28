@@ -14,7 +14,9 @@ jobs:
         run: |
           wget -q https://github.com/XIU2/CloudflareSpeedTest/releases/latest/download/cfst_linux_amd64.tar.gz
           tar -zxf cfst_linux_amd64.tar.gz
+          if [ -f cfst_linux_amd64/cfst ]; then mv cfst_linux_amd64/cfst ./cfst; fi
           chmod +x cfst
+          ls -lh cfst
       - name: Scan
         run: ./cfst -f ip.txt -o result.csv -dd -dn 400 -tl 300 -tlr 0 -n 200 -p 0
       - name: Convert to txt lists
