@@ -1,2 +1,2 @@
-# 20 best cf ips in BOS (US 🇺🇸) scanned at 2026-11-29 14:38
-172.64.78.96:443#US 🇺🇸
+# 20 best cf ips in BOS (US 🇺🇸) scanned at 2026-12-02 09:35
+172.65.161.231:443#US 🇺🇸
