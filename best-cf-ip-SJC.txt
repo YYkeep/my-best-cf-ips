@@ -1,2 +1,2 @@
-# 20 best cf ips in SJC (US 🇺🇸) scanned at 2026-12-04 09:20
-172.64.229.220:443#US 🇺🇸
+# 20 best cf ips in SJC (US 🇺🇸) scanned at 2026-12-05 23:31
+172.64.229.71:443#US 🇺🇸
