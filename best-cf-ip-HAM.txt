@@ -1,2 +1,2 @@
-# 20 best cf ips in HAM (HAM ) scanned at 2026-12-04 09:20
-141.101.90.25:443#HAM
+# 20 best cf ips in HAM (HAM ) scanned at 2026-12-05 14:47
+172.65.253.25:443#HAM
