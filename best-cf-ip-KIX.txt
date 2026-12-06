@@ -1,2 +1,2 @@
-# 20 best cf ips in KIX (JP 🇯🇵) scanned at 2026-11-29 23:24
-172.65.90.88:443#JP 🇯🇵
+# 20 best cf ips in KIX (JP 🇯🇵) scanned at 2026-12-06 04:27
+172.65.207.215:443#JP 🇯🇵
