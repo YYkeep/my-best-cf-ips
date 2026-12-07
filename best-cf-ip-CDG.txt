@@ -1,3 +1,2 @@
-# 20 best cf ips in CDG (FR 🇫🇷) scanned at 2026-12-05 23:31
-172.65.227.146:443#FR 🇫🇷
-172.65.231.246:443#FR 🇫🇷
+# 20 best cf ips in CDG (FR 🇫🇷) scanned at 2026-12-07 17:40
+162.159.160.94:443#FR 🇫🇷

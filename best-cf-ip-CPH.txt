@@ -1,3 +1,2 @@
-# 20 best cf ips in CPH (DK 🇩🇰) scanned at 2026-12-06 14:46
-172.65.230.200:443#DK 🇩🇰
-172.65.249.134:443#DK 🇩🇰
+# 20 best cf ips in CPH (DK 🇩🇰) scanned at 2026-12-07 17:40
+172.65.230.178:443#DK 🇩🇰
