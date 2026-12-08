@@ -1,2 +1,2 @@
-# 20 best cf ips in SYD (AU 🇦🇺) scanned at 2026-12-06 23:41
-172.65.203.150:443#AU 🇦🇺
+# 20 best cf ips in SYD (AU 🇦🇺) scanned at 2026-12-08 17:17
+172.65.171.41:443#AU 🇦🇺
