@@ -1,2 +1,2 @@
-# 20 best cf ips in MIA (US 🇺🇸) scanned at 2026-11-28 19:12
-172.65.90.60:443#US 🇺🇸
+# 20 best cf ips in MIA (US 🇺🇸) scanned at 2026-12-08 05:50
+172.64.78.147:443#US 🇺🇸
