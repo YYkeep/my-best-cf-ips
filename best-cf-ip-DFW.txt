@@ -1,2 +1,2 @@
-# 20 best cf ips in DFW (DFW ) scanned at 2026-12-10 11:43
-172.64.78.224:443#DFW
+# 20 best cf ips in DFW (DFW ) scanned at 2026-12-11 04:52
+172.64.78.68:443#DFW
