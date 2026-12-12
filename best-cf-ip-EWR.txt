@@ -1,3 +1,2 @@
-# 20 best cf ips in EWR (US 🇺🇸) scanned at 2026-12-11 22:31
-172.64.79.115:443#US 🇺🇸
-162.159.237.196:443#US 🇺🇸
+# 20 best cf ips in EWR (US 🇺🇸) scanned at 2026-12-12 12:37
+172.64.78.152:443#US 🇺🇸
