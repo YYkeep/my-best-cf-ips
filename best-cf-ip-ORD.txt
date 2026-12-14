@@ -1,3 +1,2 @@
-# 20 best cf ips in ORD (US 🇺🇸) scanned at 2026-12-12 12:37
-103.31.4.100:443#US 🇺🇸
-162.159.224.232:443#US 🇺🇸
+# 20 best cf ips in ORD (US 🇺🇸) scanned at 2026-12-14 02:44
+172.64.78.35:443#US 🇺🇸
