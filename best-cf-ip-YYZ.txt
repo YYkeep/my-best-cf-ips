@@ -1,2 +1,2 @@
-# 20 best cf ips in YYZ (CA 🇨🇦) scanned at 2026-12-15 17:12
-172.65.230.123:443#CA 🇨🇦
+# 20 best cf ips in YYZ (CA 🇨🇦) scanned at 2026-12-17 17:37
+172.65.232.192:443#CA 🇨🇦
