@@ -1,2 +1,2 @@
-# 20 best cf ips in ATL (US 🇺🇸) scanned at 2026-12-17 11:59
-172.64.78.253:443#US 🇺🇸
+# 20 best cf ips in ATL (US 🇺🇸) scanned at 2026-12-18 02:53
+172.64.78.202:443#US 🇺🇸

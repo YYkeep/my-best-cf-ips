@@ -1,2 +1,3 @@
-# 20 best cf ips in MAD (ES 🇪🇸) scanned at 2026-12-17 03:38
-172.65.205.63:443#ES 🇪🇸
+# 20 best cf ips in MAD (ES 🇪🇸) scanned at 2026-12-18 02:53
+172.65.64.56:443#ES 🇪🇸
+172.65.230.154:443#ES 🇪🇸
