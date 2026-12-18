@@ -1,2 +1,2 @@
-# 20 best cf ips in LYS (LYS ) scanned at 2026-12-15 17:12
-172.65.239.108:443#LYS
+# 20 best cf ips in LYS (LYS ) scanned at 2026-12-18 11:41
+172.65.239.13:443#LYS

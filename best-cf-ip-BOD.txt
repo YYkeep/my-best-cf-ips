@@ -1,2 +1,2 @@
-# 20 best cf ips in BOD (BOD ) scanned at 2026-12-15 17:12
-172.65.252.156:443#BOD
+# 20 best cf ips in BOD (BOD ) scanned at 2026-12-18 11:41
+172.65.202.69:443#BOD
