@@ -1,2 +1,2 @@
-# 20 best cf ips in PRG (PRG ) scanned at 2026-12-17 03:38
-172.65.211.106:443#PRG
+# 20 best cf ips in PRG (PRG ) scanned at 2026-12-19 02:49
+172.65.215.185:443#PRG

@@ -1,2 +1,2 @@
-# 20 best cf ips in ARN (SE 🇸🇪) scanned at 2026-12-18 21:21
-172.65.230.96:443#SE 🇸🇪
+# 20 best cf ips in ARN (SE 🇸🇪) scanned at 2026-12-19 02:49
+172.65.251.120:443#SE 🇸🇪
